@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "chayut-tools",
+  "description": "Personal Claude Code workflow plugins",
+  "owner": {
+    "name": "chayut-t",
+    "url": "https://github.com/chayut-t"
+  },
+  "plugins": [
+    {
+      "name": "parallel-tasks",
+      "source": "./plugins/parallel-tasks",
+      "description": "Run several tickets in parallel, each in its own worktree, with a review-and-fix loop before merging",
+      "category": "workflow",
+      "tags": ["subagents", "worktrees", "code-review", "parallel"]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "name": "parallel-tasks",
+  "description": "Run several tickets in parallel, each in its own worktree, with a review-and-fix loop before merging",
+  "author": {
+    "name": "chayut-t"
+  },
+  "repository": "https://github.com/chayut-t/claude-parallel-tasks",
+  "license": "MIT"
+}
